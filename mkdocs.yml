@@ -90,6 +90,9 @@ plugins:
       type: date
       enable_creation_date: false
       fallback_to_build_date: true
+      exclude:
+        - companies/index.md
+        - '*/index.md'
 
 markdown_extensions:
   - abbr
