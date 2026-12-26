@@ -134,7 +134,7 @@ Optional one-line context: number of rounds, format, location.
   inside a round. Don't use bold text as a heading.
 - **Questions** — one list item per question, worded exactly as asked. Typos and casual phrasing
   stay; that's the point of the repo.
-- **Code** — fenced with a language tag, indented under the question it belongs to.
+- **Code** — fenced with a language tag, indented under the question it belongs to. For code and nested lists, use four spaces per level.
 
 ### Naming your file
 

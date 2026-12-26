@@ -24,8 +24,8 @@ tags:
 - Tell what type of aumatation you have done that saved time in your project .
 - 11 . Can pod be scheduled if have below security constent .
 
-  ```yaml
-  securityContext:
-    runAsNonRoot: true
-    runAsUser: 0
-  ```
+    ```yaml
+    securityContext:
+      runAsNonRoot: true
+      runAsUser: 0
+    ```

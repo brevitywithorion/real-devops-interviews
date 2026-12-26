@@ -23,8 +23,8 @@ tags:
 - How azure key vault is integrated in cicd
 - What to do if an application is down
 - Scenario based includes 3 sub-questions
-  - a) If any service is down for more than 2 weeks and customer is asking for update, what will you tell to customer?
-  - b) How to troubleshoot the issue and what will be checked during the process
-  - c) what steps to take so that the issue will not happen in future
+    - a) If any service is down for more than 2 weeks and customer is asking for update, what will you tell to customer?
+    - b) How to troubleshoot the issue and what will be checked during the process
+    - c) what steps to take so that the issue will not happen in future
 - Contents written inside docker file
 - Contents written inside deployment.yaml or heml chart

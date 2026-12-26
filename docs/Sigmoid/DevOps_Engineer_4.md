@@ -74,43 +74,43 @@ tags:
 
 1. Explain the use of below linux commands:
 
-   finger,comm, netstat, jq, yq, at, atq, shuf, lsblk, less, last, nc, mtr, iftop, lsof, blkid, mkfs, nice
+    finger,comm, netstat, jq, yq, at, atq, shuf, lsblk, less, last, nc, mtr, iftop, lsof, blkid, mkfs, nice
 
 2. Write a python script which takes a user input with any alphabet in capital (the user inp should be strictly alphabet and shouldn't be small letters).Then, from a given file, find min, max, sum from the corresponding numbers of the input alphabet. After printing the above details, delete all those matched lines from the file.
 
-   eg:
+    eg:
 
-   ```text
-   file.txt
-   C,23
-   A,41
-   A,67
-   Q,44
-   C,29
-   B,88
-   A,12
+    ```text
+    file.txt
+    C,23
+    A,41
+    A,67
+    Q,44
+    C,29
+    B,88
+    A,12
 
-   If input=A, then min = 12, max = 67 , sum = 120
-   If input=B, then min = 88, max = 88 , sum = 88
-   ```
+    If input=A, then min = 12, max = 67 , sum = 120
+    If input=B, then min = 88, max = 88 , sum = 88
+    ```
 
 3. We have an app log updating in realtime, which contains multiple IP addresses who attempted connecting to it. Can you write a python script to return all the unique IP addresses from the log along with total count of unique ip addresses?
 
-   eg:
+    eg:
 
-   ```text
-   app.log
-   Connection established from : 145.11.21.78
-   Connection established from : 189.22.99.19
-   Connection established from : 145.11.21.78
+    ```text
+    app.log
+    Connection established from : 145.11.21.78
+    Connection established from : 189.22.99.19
+    Connection established from : 145.11.21.78
 
-   output should be: 145.11.21.78 , 189.22.99.19 , count=2
-   ```
+    output should be: 145.11.21.78 , 189.22.99.19 , count=2
+    ```
 
 4. Write a 3 stage Dockerfile with below scenario using pre-built images that they provided for each stage
-   1. Set and copy the env config files , env variables , bash profiles like .bashrc , .bashprofile etc which already comes with image, to the 2nd stage
-   2. Use the files from previous stage and perform some prerequisite tasks and build the code from the current directory
-   3. Use the output from the previous stage and build image
+    1. Set and copy the env config files , env variables , bash profiles like .bashrc , .bashprofile etc which already comes with image, to the 2nd stage
+    2. Use the files from previous stage and perform some prerequisite tasks and build the code from the current directory
+    3. Use the output from the previous stage and build image
 
 5. Explain how is the image creation happening ,what are layers, how are layers forming, what details will we have in the image which is created from the final stage.
 6. What steps/commands in the Dockerfile is creating intermediate images. Once the final image is created , are these intermediate images still being utilized ?

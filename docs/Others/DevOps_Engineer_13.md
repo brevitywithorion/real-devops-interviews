@@ -38,9 +38,9 @@ tags:
 - In a log file, there is a keyword ERR. Give me the count of errors in the file.
 - What is runs-on in a pipeline? Which type of runners are you using in your organization, and do you know how to configure self-hosted runners?
 - How do you trigger a pipeline if:
-  - a. Code is pushed to a specific branch?
-  - b. Ignore if it is pushed to some other branch?
-  - c. Trigger if a PR is raised?
+    - a. Code is pushed to a specific branch?
+    - b. Ignore if it is pushed to some other branch?
+    - c. Trigger if a PR is raised?
 - What is a base image in a Dockerfile?
 - Can we write a Dockerfile without a base image?
 - What are decorators in Python?
