@@ -14,6 +14,7 @@ tags:
   - topic/networking
   - topic/security
   - topic/databases
+  - topic/monitoring
 ---
 
 # SquareOps — DevOps Engineer

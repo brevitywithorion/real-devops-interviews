@@ -14,6 +14,7 @@ tags:
   - topic/linux
   - topic/git
   - topic/networking
+  - topic/kubernetes
 ---
 
 # Undisclosed company — DevOps Engineer (Interview 10)

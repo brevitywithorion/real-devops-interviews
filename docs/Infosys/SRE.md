@@ -15,6 +15,7 @@ tags:
   - topic/networking
   - topic/security
   - topic/scripting
+  - topic/monitoring
 ---
 
 # Infosys — SRE

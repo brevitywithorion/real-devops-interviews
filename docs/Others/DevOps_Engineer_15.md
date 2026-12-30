@@ -14,6 +14,7 @@ tags:
   - topic/monitoring
   - topic/networking
   - topic/scripting
+  - topic/databases
 ---
 
 # Undisclosed company — DevOps Engineer (Interview 15)
